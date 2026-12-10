@@ -1,6 +1,6 @@
 Lantern Vault Privacy Policy
 
-Developer: Eldon Edward Williams
+Developer: Eldon Williams
 Contact: Use Send Beta Feedback on the Lantern Vault page in TestFlight.
 
 Game data
