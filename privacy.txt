@@ -1,0 +1,31 @@
+Lantern Vault Privacy Policy
+
+Developer: Eldon Edward Williams
+Contact: Use Send Beta Feedback on the Lantern Vault page in TestFlight.
+
+Game data
+
+Lantern Vault stores your progress, coins, unlocks, settings, and gameplay
+statistics on your device so you can resume play and view your records.
+The game does not send this information to the developer. It does not
+require an account or use in-game advertising, tracking, or analytics.
+
+Apple services and feedback
+
+Apple handles App Store downloads and TestFlight distribution under its
+own privacy policy (https://www.apple.com/legal/privacy/). Apple may make
+crash reports or diagnostics available to the developer according to your
+Apple settings. If you send TestFlight feedback, we may
+receive your contact details, message, and any screenshots or diagnostics
+you share. We use that information to respond and troubleshoot.
+
+Retention and deletion
+
+Your local save stays on your device until you delete the app and its
+data. On iOS, choose Delete App to remove the local save. Device backups
+are managed through your Apple settings.
+
+We keep feedback and support correspondence only as long as needed to
+address the issue, unless the law requires longer retention. You can use
+the contact address above to ask about or request deletion of information
+you have sent us.
